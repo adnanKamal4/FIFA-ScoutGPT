@@ -135,6 +135,72 @@ The project not only satisfies the requested prototype requirements but also ext
 
 ---
 
+## 📸 Application Screenshots
+
+### 🏠 Home
+
+![Home](screenshots/home.png)
+
+![Home Dashboard](screenshots/home1.png)
+
+---
+
+### 🏆 Top Players
+
+![Top Players](screenshots/top_players.png)
+
+---
+
+### ⭐ Young Talents
+
+![Young Talents](screenshots/young_talents.png)
+
+---
+
+### ⚔️ Compare Players
+
+![Compare Players](screenshots/compare_players.png)
+
+![Radar Comparison](screenshots/compare_players1.png)
+
+![Statistics Comparison](screenshots/compare_players2.png)
+
+---
+
+### 📊 Analytics Dashboard
+
+![Analytics Dashboard](screenshots/Analytics Dashboard.png)
+
+![Analytics Dashboard 2](screenshots/Analytics Dashboard1.png)
+
+---
+
+### 👤 Player Profile
+
+![Player Profile](screenshots/Player Profile.png)
+
+---
+
+### 🤖 AI Scout
+
+![AI Scout](screenshots/AI Scout.png)
+
+---
+
+### 💬 Chat Assistant
+
+![Chat Assistant](screenshots/chat_assistant.png)
+
+
+
+
+
+
+
+
+
+
+
 ## Dataset Used
 
 ### FIFA Player Dataset (CSV)
