@@ -169,21 +169,22 @@ The project not only satisfies the requested prototype requirements but also ext
 
 ### 📊 Analytics Dashboard
 
-![Analytics Dashboard](screenshots/Analytics Dashboard.png)
+![Analytics Dashboard](screenshots/Analytics%20Dashboard.png)
 
-![Analytics Dashboard 2](screenshots/Analytics Dashboard1.png)
+![Analytics Dashboard 2](screenshots/Analytics%20Dashboard1.png)
 
 ---
 
 ### 👤 Player Profile
 
-![Player Profile](screenshots/Player Profile.png)
+![Player Profile](screenshots/Player%20Profile.png)
 
 ---
 
 ### 🤖 AI Scout
 
-![AI Scout](screenshots/AI Scout.png)
+![AI Scout](screenshots/AI%20Scout.png)
+
 
 ---
 
