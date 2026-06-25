@@ -1,0 +1,50 @@
+/* Main background */
+.stApp {
+    background-color: #0F172A;
+    color: white;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #111827;
+}
+
+/* Metric cards */
+div[data-testid="metric-container"] {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Buttons */
+.stButton > button {
+    width: 100%;
+    border-radius: 15px;
+    background: linear-gradient(90deg,#22C55E,#3B82F6);
+    color: white;
+    border: none;
+    font-weight: bold;
+}
+
+/* Dataframes */
+[data-testid="stDataFrame"] {
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/* Chat input */
+.stChatInputContainer {
+    border-radius: 20px;
+}
+
+/* Headers */
+h1,h2,h3 {
+    color: #22C55E;
+}
+
+/* Cards */
+div.block-container {
+    padding-top: 2rem;
+}
